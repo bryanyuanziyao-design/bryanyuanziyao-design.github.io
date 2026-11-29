@@ -80,7 +80,7 @@
     var fill = el.querySelector ? el.querySelector("#goal-fill") : null;
     if (!fill) return;
     var pctEl = document.getElementById("goal-pct");
-    var target = 42; // 占位进度 placeholder progress
+    var target = 30; // 《校园恋爱故事》制作进度 / production progress
     fill.style.width = target + "%";
     if (prefersReduced) { pctEl.textContent = target; return; }
     var t0 = null;
@@ -113,7 +113,7 @@
         s: 0.12 + Math.random() * 0.35,
         drift: (Math.random() - 0.5) * 0.15,
         o: 0.05 + Math.random() * 0.12,
-        hue: Math.random() < 0.7 ? "21,112,239" : "1,158,150"
+        hue: Math.random() < 0.7 ? "21,112,239" : "120,190,150"
       });
     }
 
@@ -258,48 +258,49 @@
     },
     about: function () {
       return lang === "zh" ? [
-        "你好，我是 Bryan —— 一名学生创作者。",
-        "喜欢写代码、做设计、折腾各种有趣的东西。",
-        "相信动手做是最好的学习方式。",
-        "(这段是占位文案，正主看到记得换成自己的故事~)"
+        "你好，我是 Bryan Yuan —— 在香港上学的一名学生。",
+        "白天上课，课余时间拍照、剪片、调色、做 3D 建模，偶尔写点代码。",
+        "2025 年拿过 RoboMaster 全港冠军，数智竞技格斗机器人赛全港冠亚军。",
+        "现在正在拍一部《校园恋爱故事》，进度 30%，敬请期待。"
       ] : [
-        "Hi, I'm Bryan — a student maker.",
-        "I love coding, designing, and tinkering with fun ideas.",
-        "I learn best by building things with my own hands.",
-        "(placeholder bio — swap in your real story anytime!)"
+        "Hi, I'm Bryan Yuan — a student based in Hong Kong.",
+        "By day I study; after class I shoot, edit, color-grade, model in 3D, and code a little.",
+        "2025 RoboMaster Hong Kong Champion; champion & runner-up in combat robotics.",
+        "Now filming a campus love story — 30% done, stay tuned."
       ];
     },
     skills: function () {
       return [
-        L("▸ 编程 programming", "▸ programming 编程") + ":  Lua · Python · JavaScript · HTML/CSS",
-        L("▸ 设计 design", "▸ design 设计") + ":  3D 建模 · Figma · 视频剪辑",
-        L("▸ 工具 tools", "▸ tools 工具") + ":  Git · VS Code · Roblox Studio",
-        L("▸ 语言 languages", "▸ languages 语言") + ":  中文 · English"
+        L("▸ 影像 filmmaking", "▸ filmmaking 影像") + ":  拍摄 1000% · 调色 10000% · 剪辑 60% · 无人机 0%",
+        L("▸ 建模设计 3d & design", "▸ 3d & design 建模设计") + ":  3D 建模 70% · Photoshop 80%",
+        L("▸ 编程 coding", "▸ coding 编程") + ":  每天都在写 / every single day",
+        L("▸ 工具 tools", "▸ tools 工具") + ":  Blender · PR · 达芬奇 · LR · PS · Maya · Shapr3D",
+        L("▸ ai 搭档 ai co-pilots", "▸ ai co-pilots ai 搭档") + ":  Kimi · Codex · Gemini · Kling Omni"
       ];
     },
     projects: function () {
       return [
-        L("01. 我的小项目们 — 去 GitHub 看看全部仓库:", "01. my little projects — see all repos on GitHub:"),
-        "    → github.com/bryanyuanziyao-design?tab=repositories",
-        L("02. 下一个作品 — 正在酝酿中...", "02. what's next — brewing something new...")
+        L("01. 《校园恋爱故事》campus love story — 制作中 30%", "01. \"campus love story\" — in production, 30% done"),
+        "    → 完成后会在这里发布 / will premiere right here",
+        L("02. 摄影与 3D 作品 → instagram.com/bryanyuan", "02. photo & 3d works → instagram.com/bryanyuan")
       ];
     },
     contact: function () {
       return [
-        L("▸ GitHub : @bryanyuanziyao-design", "▸ GitHub : @bryanyuanziyao-design"),
-        L("▸ Email  : 待补充 — 欢迎来告诉我", "▸ Email  : not set yet — tell me yours"),
-        L("▸ Discord: 待补充 — 欢迎来告诉我", "▸ Discord: not set yet — tell me yours")
+        L("▸ GitHub    : @bryanyuanziyao-design", "▸ GitHub    : @bryanyuanziyao-design"),
+        L("▸ Instagram : @bryanyuan", "▸ Instagram : @bryanyuan"),
+        L("▸ Email     : 与 GitHub 同款（见 GitHub 主页）/ same as GitHub", "▸ Email     : same handle as GitHub — see my profile")
       ];
     },
     journey: function () {
       return lang === "zh" ? [
-        "2024 — 第一次写代码，从此一发不可收拾",
-        "2025 — 开始认真做项目，用 GitHub 记录成长",
-        "2026 — 拥有了这页你正在看的个人主页"
+        "2025 — RoboMaster 2025 全港冠军",
+        "2025–26 — 数智竞技格斗机器人 全港冠军 & 亚军",
+        "NOW — 《校园恋爱故事》拍摄制作中 (30%)"
       ] : [
-        "2024 — wrote my first line of code, never looked back",
-        "2025 — started building for real, logging growth on GitHub",
-        "2026 — got this very personal site you're reading"
+        "2025 — RoboMaster 2025 Hong Kong Champion",
+        "2025–26 — combat robotics: HK Champion & 1st Runner-up",
+        "NOW — filming \"campus love story\" (30%)"
       ];
     },
     whoami: function () {
@@ -396,6 +397,20 @@
       return;
     }
 
+    /* --- motto easter egg: 你每天都會忘記成千上萬件事 --- */
+    if (low.indexOf("每天都會忘記") !== -1 || low.indexOf("每天都忘记") !== -1 ||
+        low.indexOf("成千上萬") !== -1 || low.indexOf("成千上万") !== -1 ||
+        low === "motto" || low === "座右銘" || low === "座右铭") {
+      typeLines(lang === "zh" ? [
+        "「你每天都會忘記成千上萬件事，何不讓這件事也成為其中之一？」",
+        "—— 你亲自设定的彩蛋 / your own easter egg"
+      ] : [
+        "\"You forget a thousand things every day. How 'bout you make sure this is one of them?\"",
+        "— your own easter egg / 你亲自设定的彩蛋"
+      ], "t-hl", 0);
+      return;
+    }
+
     /* --- ls --- */
     if (head === "ls" || low === "list") {
       typeLines(["about.me   skills.txt   projects/   secret.txt"], "t-hl", 0);
@@ -430,7 +445,7 @@
 
     /* --- unknown --- */
     typeLines(lang === "zh" ? [
-      "唔……我还不会回应「" + cmd + "」。",
+      "唔……我还不会回应「" + cmd + "。",
       "输入 help 看看我会什么，或者直接跟我打招呼也行~"
     ] : [
       "hmm... I don't know how to respond to \"" + cmd + "\" yet.",

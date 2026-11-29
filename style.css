@@ -7,7 +7,8 @@
 :root {
   --c-mist:      #F5FAFF;   /* lightest blue-white, page ground   */
   --c-powder:    #A5CFDE;   /* powder blue, atmosphere blobs      */
-  --c-ice:       #DEEEFF;   /* pale blue, chips & soft fills      */
+  --c-ice:       #E2F2E8;   /* pale mint, chips & soft fills      */
+  --c-mint:      #B4DBBC;   /* signature mint green, #b4dbbc      */
   --c-blue:      #1570EF;   /* vivid electric blue, accent        */
   --c-deep:      #003B8F;   /* deep blue, headings                */
   --c-teal:      #019E96;   /* teal, interactive states           */
@@ -82,7 +83,7 @@ body {
 }
 .blob-2 {
   width: 38vw; height: 38vw; bottom: -10vw; left: -14vw;
-  background: radial-gradient(circle, var(--c-ice), transparent 68%);
+  background: radial-gradient(circle, var(--c-mint), transparent 68%);
 }
 
 /* ============ navbar ============ */
@@ -351,7 +352,7 @@ main { position: relative; z-index: 1; }
 .hud-progress-fill {
   height: 100%; width: 0;
   border-radius: var(--r-pill);
-  background: linear-gradient(90deg, var(--c-teal), var(--c-blue));
+  background: linear-gradient(90deg, var(--c-mint), var(--c-blue));
   transition: width 1.6s var(--ease-out);
 }
 .hud-goal-sub { margin-top: 8px; font-size: 0.78rem; }
@@ -377,6 +378,21 @@ main { position: relative; z-index: 1; }
 .skill-list { list-style: none; }
 .skill-list li { margin-bottom: 15px; }
 .skill-name { display: block; font-weight: 500; font-size: 0.95rem; margin-bottom: 6px; }
+.skill-name b { font-family: var(--font-mono); font-weight: 600; font-size: 0.82em; color: var(--accent); }
+
+/* project progress mini-bar */
+.proj-progress {
+  display: block;
+  margin-top: 10px; height: 6px; max-width: 260px;
+  border-radius: var(--r-pill);
+  background: var(--c-ice);
+  overflow: hidden;
+}
+.proj-progress span {
+  display: block; height: 100%; width: 30%;
+  border-radius: var(--r-pill);
+  background: linear-gradient(90deg, var(--c-blue), var(--c-mint));
+}
 .skill-bar {
   display: block; height: 7px; border-radius: var(--r-pill);
   background: var(--c-ice);
@@ -385,7 +401,7 @@ main { position: relative; z-index: 1; }
 .skill-bar span {
   display: block; height: 100%; width: 0;
   border-radius: var(--r-pill);
-  background: linear-gradient(90deg, var(--c-blue), var(--c-teal));
+  background: linear-gradient(90deg, var(--c-blue), var(--c-mint));
   transition: width 1.2s var(--ease-out);
 }
 .skill-bar.go span { width: var(--lv); }
@@ -440,7 +456,7 @@ a.project-row:hover .project-name { background-size: 100% 2px; }
   content: "";
   position: absolute; left: 8px; top: 6px; bottom: 6px;
   width: 2px;
-  background: linear-gradient(var(--c-blue), var(--c-teal));
+  background: linear-gradient(var(--c-blue), var(--c-mint));
   border-radius: 2px;
   transform-origin: top;
 }
