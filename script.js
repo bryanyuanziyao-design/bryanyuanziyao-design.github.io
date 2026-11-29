@@ -445,7 +445,7 @@
 
     /* --- unknown --- */
     typeLines(lang === "zh" ? [
-      "唔……我还不会回应「" + cmd + "。",
+      "唔……我还不会回应「" + cmd + "」。",
       "输入 help 看看我会什么，或者直接跟我打招呼也行~"
     ] : [
       "hmm... I don't know how to respond to \"" + cmd + "\" yet.",
